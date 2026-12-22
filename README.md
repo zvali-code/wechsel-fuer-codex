@@ -10,8 +10,8 @@
 
 | System | Programm | Start |
 | --- | --- | --- |
-| Windows 11 · x64 | [Windows-ZIP herunterladen](https://github.com/wrz8vvws9h-a11y/wechsel-fuer-codex/releases/download/v0.1.0/Wechsel-0.1.0-Windows-x64.zip) | Entpacken und **Wechsel.exe** öffnen |
-| Ubuntu 24.04 · x64 | [Ubuntu-Archiv herunterladen](https://github.com/wrz8vvws9h-a11y/wechsel-fuer-codex/releases/download/v0.1.0/Wechsel-0.1.0-Ubuntu-x64.tar.gz) | Lokal entpacken und **Wechsel** starten |
+| Windows 11 · x64 | [Windows-ZIP herunterladen](https://github.com/zvali-code/wechsel-fuer-codex/releases/download/v0.1.0/Wechsel-0.1.0-Windows-x64.zip) | Entpacken und **Wechsel.exe** öffnen |
+| Ubuntu 24.04 · x64 | [Ubuntu-Archiv herunterladen](https://github.com/zvali-code/wechsel-fuer-codex/releases/download/v0.1.0/Wechsel-0.1.0-Ubuntu-x64.tar.gz) | Lokal entpacken und **Wechsel** starten |
 
 [Kurzanleitung](START.txt) · [Ausführliche Anleitung](ANLEITUNG.md) · [SHA-256-Prüfsummen](SHA256SUMS.txt) · [Nutzung](NUTZUNG.md)
 
