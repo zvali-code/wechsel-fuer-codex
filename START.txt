@@ -1,0 +1,69 @@
+WECHSEL FÜR CODEX                         0.1.0 · BETA
+Windows 11 und Ubuntu · x86-64 · unabhängiges Community-Werkzeug
+
+Wechsel überträgt deine lokalen Codex-Chats zwischen zwei eigenen
+Systemen. Die App braucht einen gemeinsamen Ordner. Du kannst dazu
+eine Datenpartition oder einen externen Datenträger verwenden.
+
+VOR DEM ERSTEN MAL
+
+• Installiere dieselbe Codex-Version auf beiden Systemen. Melde dich
+  auf jedem System separat mit demselben Konto an.
+• Beginne auf dem System mit deinen Chats. Das andere darf noch keine
+  eigenen Chats enthalten. Zwei Verläufe werden nicht zusammengeführt.
+• Sichere bei geschlossener App beide .codex-Ordner separat.
+• Wähle einen privaten gemeinsamen Ordner mit ausreichend freiem
+  Platz. Beide Systeme müssen ihn lesen und beschreiben können.
+  Benutze die Systeme abwechselnd. Vermeide gleichzeitig laufende
+  Synchronisationsprogramme und Cloud-Ordner.
+• Beende ChatGPT, Codex und Editoren mit aktiver Codex-Erweiterung.
+
+STARTEN
+
+Windows     ZIP vollständig entpacken und Wechsel.exe doppelklicken.
+Ubuntu      TAR.GZ in einen lokalen Ordner entpacken und Wechsel
+            starten. Falls nötig, in den Dateieigenschaften das
+            Ausführen als Programm erlauben.
+
+Die Programme laufen ohne separate Python-Installation. Sie sind
+nicht signiert. Verwende nur Pakete aus einer vertrauenswürdigen Quelle.
+Du brauchst keine Administratorrechte für die App.
+
+EINMAL VERBINDEN
+
+1. Auf dem ersten System „Ablage einrichten“ wählen. Den gemeinsamen
+   Ordner auswählen. Lass das Projektfeld leer, wenn deine Projekte im
+   Benutzerordner oder im gemeinsamen Ordner liegen.
+2. „Verschlüsselt sichern“ anklicken. Den angezeigten Code separat
+   aufbewahren. Über „Code anzeigen“ kannst du ihn wieder abrufen.
+3. Sobald „Wechsel möglich“ erscheint, auf das zweite System wechseln.
+   Den gemeinsamen Ordner dort einbinden.
+4. „Mit Code verbinden“ wählen. Den gleichen Ordner wählen, in dem
+   jetzt „Wechsel-Daten“ liegt. Den Code eingeben.
+5. Die grüne Meldung abwarten. Dann Codex öffnen und einen bekannten
+   Chat prüfen. Projektpfade und Berechtigungen kontrollieren.
+
+IM ALLTAG
+
+• Öffne Wechsel vor Codex. Aktiviere auf Wunsch auf beiden Systemen
+  „Beim Anmelden öffnen und automatisch abgleichen“.
+• Lass Wechsel geöffnet oder minimiere das Fenster.
+• Vor jedem Systemwechsel offene Aufgaben beenden und ChatGPT ganz
+  schliessen. Warte, bis die App „Wechsel möglich“ anzeigt.
+• Auf dem anderen System zuerst Wechsel öffnen und den Import abwarten.
+• Die App prüft beim Start und nach dem Beenden von Codex. Wenn du
+  Wechsel schliesst, endet die Automatik. Beim direkten Neustart mit
+  geöffneter App kann die Übertragung unvollständig bleiben.
+
+WENN ETWAS SCHIEFLÄUFT
+
+Bei „Abgleich angehalten“ die Meldung im Fenster lesen. Bei fehlendem
+Laufwerk den Datenträger wieder einbinden und „Jetzt abgleichen“ wählen.
+Bei einem unterbrochenen Import Codex geschlossen lassen und erst
+„Reparieren“ wählen. Bei Konflikten beide Profile und die gemeinsame
+Ablage sichern, bevor du etwas änderst.
+
+Lies die README.md für Speicherorte, Datenschutz und Grenzen.
+Für die eigene Nutzung gelten die Hinweise in NUTZUNG.md.
+Gib nur den Link zur Projektseite weiter. Deine Verbindung, den
+Kopplungscode, die Ablage und die Sicherungen behältst du für dich.
